@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mubeena | Full-Stack Developer</title>
+  <meta name="description" content="Mubeena - Full-Stack Web Developer"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">&lt;Mubeena/&gt;</div>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="container hero-content">
+      <h1>Hi, I'm Mubeena</h1>
+      <p class="typewriter">Full-Stack Developer</p>
+      <p>I build beautiful, fast, and scalable web applications.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img src="RESUME/Profile picture.jpg" alt="Mubeena" class="about-img"
+        style="width: 300px; height: 300px; border-radius: 50%; object-fit: cover;">
+        <div class="about-text">
+          <h3>Passionate Developer</h3>
+          <p> Passionate Full-Stack Developer skilled in React, Node.js, and modern web technologies. 
+  I love solving problems with clean, efficient code and beautiful design.</p> 
+  <p>Currently open to new opportunities — let's connect and create something great!</p>
+
+          <a href="RESUME/Mubeena resumeee1.pdf"
+           class="btn btn-primary" 
+           download>
+           <i class="fas fa-file-download"></i>Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2>Skills & Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill-item"><i class="fab fa-html5"></i><p>HTML5</p></div>
+        <div class="skill-item"><i class="fab fa-css3-alt"></i><p>CSS3</p></div>
+        <div class="skill-item"><i class="fab fa-js-square"></i><p>JavaScript</p></div>
+        <div class="skill-item"><i class="fab fa-react"></i><p>React</p></div>
+        <div class="skill-item"><i class="fab fa-git-alt"></i><p>Git</p></div>
+        <div class="skill-item"><i class="fab fa-figma"></i><p>Figma</p></div>
+         <div class="skill-item"><i class="fas fa-database"></i><p>SQL</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2>Featured Projects</h2>
+      
+      <div class="projects-grid">
+        
+        </div>
+        <div class="project-card" data-category="node">
+          <img src="https://via.placeholder.com/600x400/10b981/ffffff?text=Task+API" alt="Task Focus">
+          <div class="project-info">
+            <h3>Task Focus</h3>
+            <p>React + HTML5 + CSS3</p>
+            <a href="https://github.com/Mubeena2811/Task-Focus" target="_blank">GitHub</a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="6" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mubeena. Crafted with <span style="color:#e11d48;">heart</span> using HTML, CSS & JS</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+     
+    </div>
+  </footer>
+
+  <!-- Dark Mode Toggle Button (Floating) -->
+  <button id="darkModeToggle" 
+        style="position:fixed; top:20px; right:20px; z-index:9999; 
+               background:#333; color:white; border:none; 
+               padding:12px; border-radius:50%; font-size:18px; 
+               box-shadow:0 4px 15px rgba(0,0,0,0.3);">
+    <i class="fas fa-moon"></i>
+</button>
+<script>
+    const toggle = document.getElementById('darkModeToggle');
+
+    // Load saved preference
+    if (localStorage.getItem('darkMode') === 'enabled') {
+        document.body.classList.add('dark-mode');
+        toggle.innerHTML = '<i class="fas fa-sun"></i>';
+    }
+
+    toggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        
+        if (document.body.classList.contains('dark-mode')) {
+            toggle.innerHTML = '<i class="fas fa-sun"></i>';
+            localStorage.setItem('darkMode', 'enabled');
+        } else {
+            toggle.innerHTML = '<i class="fas fa-moon"></i>';
+            localStorage.setItem('darkMode', 'disabled');
+        }
+    });
+</script>
+</body>
+</html>
